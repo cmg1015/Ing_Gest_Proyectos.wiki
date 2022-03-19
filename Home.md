@@ -1,1 +1,18 @@
-Welcome to the Ing_Gest_Proyectos wiki!
+Somos el equipo de trabajo <identificador de grupo de teoría> de la Universidad de Burgos del Grado de Ingeniería de la Salud
+
+   * Esther Iglesias Gutiérrez 
+   * Fatima Ezzahra Makroudi Ouennas  FatimaEzzahraM
+   * Carmen Marcos Gordillo
+   * Malena Pérez Sevilla
+   * Alba Sainz González
+   * Lucía Segura Benito
+
+Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
+
+Nuestras principales fuentes bibliográficas son:
+
+Libro: SCRUM Master
+
+Libro: SCRUM y XP desde las trincheras
+
+Agile Alliance
