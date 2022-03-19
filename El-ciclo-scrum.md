@@ -7,8 +7,10 @@
     para sincronizar el trabajo y establecer un plan que llevar a cabo a lo largo del día hasta la próxima reunión.
   * Propietario del producto:
   * Desarrollador:
-  * Grupo de trabajo:
-  * Equipo:
+  * Grupo de trabajo: Grupo de personas que tienen una asignación específica de tareas, responsabilidades, y siguen un proceso o pautas de ejecución. 
+    Aunque tengan un jefe en común o trabajen en la misma empresa, cada uno responde de forma individual.
+  * Equipo: Grupo de personas que trabajan en colaboración y con un propósito común, velan por conseguir el mayor valor posible para la visión del 
+    cliente.
   * Scrum Master: Es el responsable de moderar los scrum diarios, gestionar los posibles problemas o dudas que puedan surgir en el equipo así como los 
     impedimentos que puedan dificultar el avance de un sprint. Además se encarga que tanto el cliente como el equipo de desarrollo pueden organizarse y 
     trabajar en autonomía.
