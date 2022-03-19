@@ -21,7 +21,7 @@
                            evolucionan con el desarrollo del producto.
   * **Artefactos:** Son herramientas del scrum, es decir, sus bloques de construcción elementales que sirven para ayudar a los roles durante los eventos.
   * **Eventos:** Prácticas y actividades que constituyen la rutina de trabajo en scrum.
-  * **Pila de sprint: **Son registros de los requisitos desde el punto de vista de los desarrolladores en la que se incluyen una lista de los trabajos 
+  * **Pila de sprint: ** Son registros de los requisitos desde el punto de vista de los desarrolladores en la que se incluyen una lista de los trabajos 
                          a realizar durante un sprint para generar el incremento necesario.
   * **Revisión sprint:**  Consiste en un análisis e inspección del incremento que se ha generado y la actualización de la pila del producto si fuese 
                        necesario.
