@@ -14,10 +14,12 @@
   * Scrum Master: Es el responsable de moderar los scrum diarios, gestionar los posibles problemas o dudas que puedan surgir en el equipo así como los 
     impedimentos que puedan dificultar el avance de un sprint. Además se encarga que tanto el cliente como el equipo de desarrollo pueden organizarse y 
     trabajar en autonomía.
-  * Pila de producto:
-  * Artefactos:
+  * Pila de producto: : Son registros de forma priorizada de los requisitos desde el punto de vista del cliente. Comienzan con una visión inicial y 
+    evolucionan con el desarrollo del producto.
+  * Artefactos: Son herramientas del scrum, es decir, sus bloques de construcción elementales que sirven para ayudar a los roles durante los eventos.
   * Eventos:
-  * Pila de sprint:
+  * Pila de sprint: : Son registros de los requisitos desde el punto de vista de los desarrolladores en la que se incluyen una lista de los trabajos a 
+    realizar durante un sprint para generar el incremento necesario.
   * Revisión sprint:
   * Tiempo ideal: Es el tiempo de trabajo en condiciones ideales. Al diseñar un sprint se tiende a estimar el esfuerzo en tiempo ideal por lo que es 
     importante ser objetivos con el tiempo para una mejor organización.
