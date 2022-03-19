@@ -9,13 +9,16 @@
   * Desarrollador:
   * Grupo de trabajo:
   * Equipo:
-  * Scrum Master:
+  * Scrum Master: Es el responsable de moderar los scrum diarios, gestionar los posibles problemas o dudas que puedan surgir en el equipo así como los 
+    impedimentos que puedan dificultar el avance de un sprint. Además se encarga que tanto el cliente como el equipo de desarrollo pueden organizarse y 
+    trabajar en autonomía.
   * Pila de producto:
   * Artefactos:
   * Eventos:
   * Pila de sprint:
   * Revisión sprint:
-  * Tiempo ideal:
+  * Tiempo ideal: Es el tiempo de trabajo en condiciones ideales. Al diseñar un sprint se tiende a estimar el esfuerzo en tiempo ideal por lo que es 
+    importante ser objetivos con el tiempo para una mejor organización.
 
 # Diagrama conceptual
 # Preguntas de comprensión
