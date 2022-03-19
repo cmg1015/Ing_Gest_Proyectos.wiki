@@ -11,3 +11,7 @@ Estimación: Determinación de un elemento o factor; cálculo que se realiza a p
 Procrastinación: Posponer deliberadamente tareas importantes pendientes, a pesar de tener la oportunidad de llevarlas a cabo.
 
 Andon: Indicaciones con luces de diferentes color o representaciones gráficas que reflejan el funcionamiento normal del sistema o posibles fallos.
+
+Incertidumbre: Medida cuantitativa de la calidad del resultado de medición, que permite que los resultados de medida sean comparados con otros resultados, referencias, especificaciones o normas.
+
+Retrospectivo: Aquello que tiene en cuenta un desarrollo o un trabajo que se realizó en el pasado.
