@@ -35,4 +35,7 @@
  
 ***
 > [Scrum Alliance](https://www.agilealliance.org/sponsors/scrum-alliance/)
+
+***
+
  > [Agile Training](https://www.agilealliance.org/training/)
