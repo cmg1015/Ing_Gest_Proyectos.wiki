@@ -1,28 +1,31 @@
 # Resumen de contenidos
 # Glosario de términos
-  * Sprint: Consiste en un periodo de tiempo específico durante el cual se construye el incremento del producto, se recomienda no exceder las 4 semanas.
-  * Incremento: Hace referencia a la parte del producto que ha sido producida en un sprint y que se encuentra en la fase de entrega al cliente, es decir,
-    la parte del producto está terminada, probada y operativa. Los prototipos o partes pendientes no se consideran como incremento.
-  * Scrum diario: Son reuniones diarias entre los desarrolladores en las que se discuten las tareas del sprint y el trabajo pendiente en cada una
-    para sincronizar el trabajo y establecer un plan que llevar a cabo a lo largo del día hasta la próxima reunión.
-  * Propietario del producto: Es la persona encargada de tomar las decisiones del cliente, de forma que su responsabilidad es el valor del producto
-  * Desarrollador: Son profesionales multifuncionales que trabajan con responsabilidad compartida encargados de realizar el incremento de cada sprint.
-  * Grupo de trabajo: Grupo de personas que tienen una asignación específica de tareas, responsabilidades, y siguen un proceso o pautas de ejecución. 
-    Aunque tengan un jefe en común o trabajen en la misma empresa, cada uno responde de forma individual.
-  * Equipo: Grupo de personas que trabajan en colaboración y con un propósito común, velan por conseguir el mayor valor posible para la visión del 
-    cliente.
-  * Scrum Master: Es el responsable de moderar los scrum diarios, gestionar los posibles problemas o dudas que puedan surgir en el equipo así como los 
-    impedimentos que puedan dificultar el avance de un sprint. Además se encarga que tanto el cliente como el equipo de desarrollo pueden organizarse y 
-    trabajar en autonomía.
-  * Pila de producto: : Son registros de forma priorizada de los requisitos desde el punto de vista del cliente. Comienzan con una visión inicial y 
-    evolucionan con el desarrollo del producto.
-  * Artefactos: Son herramientas del scrum, es decir, sus bloques de construcción elementales que sirven para ayudar a los roles durante los eventos.
-  * Eventos:
-  * Pila de sprint: : Son registros de los requisitos desde el punto de vista de los desarrolladores en la que se incluyen una lista de los trabajos a 
-    realizar durante un sprint para generar el incremento necesario.
-  * Revisión sprint:
-  * Tiempo ideal: Es el tiempo de trabajo en condiciones ideales. Al diseñar un sprint se tiende a estimar el esfuerzo en tiempo ideal por lo que es 
-    importante ser objetivos con el tiempo para una mejor organización.
+  * **Sprint:** Consiste en un periodo de tiempo específico durante el cual se construye el incremento del producto, se recomienda no exceder las 4 
+                semanas.
+  *** Incremento:** Hace referencia a la parte del producto que ha sido producida en un sprint y que se encuentra en la fase de entrega al cliente, es 
+                    decir,la parte del producto está terminada, probada y operativa. Los prototipos o partes pendientes no se consideran como incremento.
+  *** Scrum diario:** Son reuniones diarias entre los desarrolladores en las que se discuten las tareas del sprint y el trabajo pendiente en cada una
+                      para sincronizar el trabajo y establecer un plan que llevar a cabo a lo largo del día hasta la próxima reunión.
+  * **Propietario del producto:** Es la persona encargada de tomar las decisiones del cliente, de forma que su responsabilidad es el valor del producto
+  * **Desarrollador:** Son profesionales multifuncionales que trabajan con responsabilidad compartida encargados de realizar el incremento de cada 
+                       sprint.
+  * **Grupo de trabajo:** Grupo de personas que tienen una asignación específica de tareas, responsabilidades, y siguen un proceso o pautas de ejecución. 
+                          Aunque tengan un jefe en común o trabajen en la misma empresa, cada uno responde de forma individual.
+  * **Equipo:** Grupo de personas que trabajan en colaboración y con un propósito común, velan por conseguir el mayor valor posible para la visión del 
+                cliente.
+  * **Scrum Master:** Es el responsable de moderar los scrum diarios, gestionar los posibles problemas o dudas que puedan surgir en el equipo así como 
+                      los impedimentos que puedan dificultar el avance de un sprint. Además se encarga que tanto el cliente como el equipo de desarrollo 
+                      pueden organizarse y trabajar en autonomía.
+  * **Pila de producto:** Son registros de forma priorizada de los requisitos desde el punto de vista del cliente. Comienzan con una visión inicial y 
+                           evolucionan con el desarrollo del producto.
+  * **Artefactos:** Son herramientas del scrum, es decir, sus bloques de construcción elementales que sirven para ayudar a los roles durante los eventos.
+  * **Eventos:** Prácticas y actividades que constituyen la rutina de trabajo en scrum.
+  *** Pila de sprint:**  Son registros de los requisitos desde el punto de vista de los desarrolladores en la que se incluyen una lista de los trabajos a 
+                        realizar durante un sprint para generar el incremento necesario.
+  * **Revisión sprint: **Consiste en un análisis e inspección del incremento que se ha generado y la actualización de la pila del producto si fuese 
+                       necesario.
+  * **Tiempo ideal:** Es el tiempo de trabajo en condiciones ideales. Al diseñar un sprint se tiende a estimar el esfuerzo en tiempo ideal por lo que es 
+                      importante ser objetivos con el tiempo para una mejor organización.
 
 # Diagrama conceptual
 # Preguntas de comprensión
