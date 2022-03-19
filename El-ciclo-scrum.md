@@ -31,4 +31,6 @@
 # Diagrama conceptual
 # Preguntas de comprensión
 # Enlaces de interés de la página Agile Alliance
-  * [Scrum Master](https://www.agilealliance.org/glossary/scrum-master/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'scrum*20master))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
+  [Scrum Master](https://www.agilealliance.org/glossary/scrum-master/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'scrum*20master))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
+  [Scrum Alliance](https://www.agilealliance.org/sponsors/scrum-alliance/)
+  [Agile Training](https://www.agilealliance.org/training/)
