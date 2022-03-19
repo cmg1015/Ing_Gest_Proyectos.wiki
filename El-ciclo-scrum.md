@@ -1,8 +1,10 @@
 # Resumen de contenidos
 # Glosario de términos
-  * Sprint:
-  * Incremento:
-  * Scrum diario:
+  * Sprint: Consiste en un periodo de tiempo específico durante el cual se construye el incremento del producto, se recomienda no exceder las 4 semanas.
+  * Incremento: Hace referencia a la parte del producto que ha sido producida en un sprint y que se encuentra en la fase de entrega al cliente, es decir,
+    la parte del producto está terminada, probada y operativa. Los prototipos o partes pendientes no se consideran como incremento.
+  * Scrum diario: Son reuniones diarias entre los desarrolladores en las que se discuten las tareas del sprint y el trabajo pendiente en cada una
+    para sincronizar el trabajo y establecer un plan que llevar a cabo a lo largo del día hasta la próxima reunión.
   * Propietario del producto:
   * Desarrollador:
   * Grupo de trabajo:
