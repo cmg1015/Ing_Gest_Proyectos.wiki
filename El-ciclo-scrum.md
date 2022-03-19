@@ -5,8 +5,8 @@
     la parte del producto está terminada, probada y operativa. Los prototipos o partes pendientes no se consideran como incremento.
   * Scrum diario: Son reuniones diarias entre los desarrolladores en las que se discuten las tareas del sprint y el trabajo pendiente en cada una
     para sincronizar el trabajo y establecer un plan que llevar a cabo a lo largo del día hasta la próxima reunión.
-  * Propietario del producto:
-  * Desarrollador:
+  * Propietario del producto: Es la persona encargada de tomar las decisiones del cliente, de forma que su responsabilidad es el valor del producto
+  * Desarrollador: Son profesionales multifuncionales que trabajan con responsabilidad compartida encargados de realizar el incremento de cada sprint.
   * Grupo de trabajo: Grupo de personas que tienen una asignación específica de tareas, responsabilidades, y siguen un proceso o pautas de ejecución. 
     Aunque tengan un jefe en común o trabajen en la misma empresa, cada uno responde de forma individual.
   * Equipo: Grupo de personas que trabajan en colaboración y con un propósito común, velan por conseguir el mayor valor posible para la visión del 
