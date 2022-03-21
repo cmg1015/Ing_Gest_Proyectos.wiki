@@ -10,8 +10,6 @@ trabajo hemos llegado a valorar: A los individuos y su interacción, por encima 
 herramientas; el software que funciona, por encima de la documentación exhaustiva; la colaboración con el cliente, por encima de la negociación contractual; la respuesta al cambio, por encima del seguimiento de un plan. Aunque hay valor en los elementos de la derecha, valoramos más los de
 la izquierda
 * **Documentación**: Es un soporte físico que permite registrar y comunicar información relevante para el proyecto. Por cuestiones legales o normativas, pueden ser obligatorios. Pero su relevancia es menor que la del producto. El Manifiesto Ágil la considera innecesaria.
-*  **Gestión evolutiva**: tiene como objetivo entregar lo antes posible un producto
-mínimo viable, e incrementar su valor de forma continua. Emplea una estrategia de
-solapamiento de las fases de trabajo y desarrollo incremental, que se puede obtener
-manteniendo un ritmo de iteraciones breves y cíclicas o un flujo de desarrollo
-constante.
+*  **Gestión evolutiva**: tiene como objetivo entregar lo antes posible un producto mínimo viable, e incrementar su valor de forma continua. Emplea una estrategia de solapamiento de las fases de trabajo y desarrollo incremental, que se puede obtener manteniendo un ritmo de iteraciones breves y cíclicas o un flujo de desarrollo constante.
+*  **Desarrollo**: puede darse de forma completa o incremental. En el caso de un desarrollo completo, la descripción de lo que se desea obtener
+está disponible al inicio del proyecto; es completa y detallada y sirve de base para estimar. En los desarrollos incrementales, la descripción completa de lo que se desea obtener no está disponible al inicio. Se complementa y evoluciona durante el desarrollo, que se puede gestionar con dos tácticas diferentes: desarrollo incremental continuo y desarrollo iterativo.
