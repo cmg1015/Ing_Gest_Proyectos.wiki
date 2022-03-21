@@ -1,4 +1,5 @@
-##Glosario de términos##
+# Resumen
+# Glosario de términos
 
 * **Ley de parkinson:** “El trabajo se expande hasta llenar el tiempo disponible para que se termine”. Cuanto menos tiempo se tiene para realizar una tarea mayor es el esfuerzo para concluirla, mientras que cuando se tiene más tiempo, menos esfuerzo se realiza para llevarla a cabo.
 
