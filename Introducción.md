@@ -9,3 +9,4 @@ software, haciéndolo y ayudando a otros a que lo hagan. Con este
 trabajo hemos llegado a valorar: A los individuos y su interacción, por encima de los procesos y las
 herramientas; el software que funciona, por encima de la documentación exhaustiva; la colaboración con el cliente, por encima de la negociación contractual; la respuesta al cambio, por encima del seguimiento de un plan. Aunque hay valor en los elementos de la derecha, valoramos más los de
 la izquierda
+**Documentación**: Es un soporte físico que permite registrar y comunicar información relevante para el proyecto. Por cuestiones legales o normativas, pueden ser obligatorios. Pero su relevancia es menor que la del producto. El Manifiesto Ágil la considera innecesaria.
