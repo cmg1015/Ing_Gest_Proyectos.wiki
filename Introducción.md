@@ -1,2 +1,5 @@
-**GLOSARIO**
- Gestión ágil:  es la antítesis al modelo de gestión de proyectos predictiva. Se basa en realizar entregas de forma continua y en integrar el feedback del cliente con cada iteración.
+# **GLOSARIO**
+ * **Gestión ágil**:  es la antítesis al modelo de gestión de proyectos predictiva. Se basa en realizar entregas de forma continua y en integrar el feedback del cliente con cada iteración.
+*   **Gestión predictiva**:se centra en planificar, en calcular un presupuesto y marcar plazos de entrega. Si el proyecto final se termina en la fecha acordada, sin exceder el coste y con todas las funcionalidades del plan inicial, se considera un éxito.
+
+* **Ingeniería de procesos**: en los entornos de producción industrial existía un principio básico de calidad, contrastado con éxito: «la calidad del resultado depende de la calidad de los procesos empleados». Dicho de otra forma: no se necesita a gente brillante o muy cualificada; mientras los procesos empleados sean de calidad, el resultado será de calidad.
