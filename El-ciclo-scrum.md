@@ -29,6 +29,9 @@
                       importante ser objetivos con el tiempo para una mejor organización.
 
 # Diagrama conceptual
+
+EL CICLO ITERATIVO EN SCRUM
+
 ![image](https://user-images.githubusercontent.com/100435364/159894358-22d04e84-3385-46cb-b49e-ee37ce235e44.png)
 
 FORMATO DE LA REUNIÓN
