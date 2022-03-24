@@ -47,6 +47,10 @@ EL CICLO ITERATIVO EN SCRUM
 
 ![image](https://user-images.githubusercontent.com/100435364/159900459-9d3036c2-ee27-4a4d-8a08-fa5542528b88.png)
 
+SPRINT
+
+![image](https://user-images.githubusercontent.com/100435364/159902226-75bb5fea-6917-4655-9b34-d2186ecefdc2.png)
+
 DAILY SCRUM
 
 ![image](https://user-images.githubusercontent.com/100435364/159901247-0faac437-3b4d-4aa8-9738-e9d193b0c191.png)
