@@ -31,14 +31,15 @@
 # Diagrama conceptual
 ![image](https://user-images.githubusercontent.com/100435364/159894358-22d04e84-3385-46cb-b49e-ee37ce235e44.png)
 
+![image](https://user-images.githubusercontent.com/100435364/159895440-a9f93799-eed4-4a1e-8456-84c07620a74f.png)
+
+
 # Preguntas de comprensión
 # Enlaces de interés de la página Agile Alliance
   > [Scrum Master](https://www.agilealliance.org/glossary/scrum-master/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'scrum*20master))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
  
 ***
 > [Scrum Alliance](https://www.agilealliance.org/sponsors/scrum-alliance/)
-
-![image](https://user-images.githubusercontent.com/100435364/159895311-627bbbfb-1959-4f51-a58b-8f775a23e663.png)
 
 
 ***
