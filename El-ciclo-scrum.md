@@ -31,6 +31,7 @@
 # Diagrama conceptual
 ![image](https://user-images.githubusercontent.com/100435364/159894358-22d04e84-3385-46cb-b49e-ee37ce235e44.png)
 
+FORMATO DE LA REUNIÓN
 ![image](https://user-images.githubusercontent.com/100435364/159895440-a9f93799-eed4-4a1e-8456-84c07620a74f.png)
 
 
