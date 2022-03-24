@@ -34,6 +34,9 @@ LAS REGLAS DE SCRUM
 
 ![image](https://user-images.githubusercontent.com/100435364/159896553-9f9d70f0-4f8e-4783-9d73-9d3c18f5816e.png)
 
+
+![image](https://user-images.githubusercontent.com/100435364/159898403-8f3b59ab-041e-4856-9a9b-4b2551d517da.png)
+
 EL CICLO ITERATIVO EN SCRUM
 
 ![image](https://user-images.githubusercontent.com/100435364/159894358-22d04e84-3385-46cb-b49e-ee37ce235e44.png)
