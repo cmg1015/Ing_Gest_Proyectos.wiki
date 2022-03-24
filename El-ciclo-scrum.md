@@ -67,6 +67,17 @@ REVISIÓN DE SPRINT
 
 
 # Preguntas de comprensión
+  *** ¿Cuál es objetivo de la pila de producto?**
+    El principal objetivo es describir el estado que tendrá el producto en el futuro y dibujar una visión compartida por el equipo para planificar su 
+    desarrollo.
+  *** ¿Con qué fin se descomponen en  unidades de tamaño apropiado las historias de usuario?**
+    Esto se hace para monitorizar el avance a diario y para identificar los posibles riesgos y problemas sin tener que recurrir a procesos de gestión 
+    complejos.
+  *** Define cómo es el protocolo más frecuente del scrum diario.**
+    Este protocolo comienza con la información de lo realizado el día anterior, lo previsto por hacer y si se prevé algún tipo de impedimento por cada 
+    miembro, de forma que cada persona actualiza en la pila del sprint el tiempo o esfuerzo pendiente de sus tareas. Esto permite actualizar a su vez el 
+    gráfico con el que el equipo monitoriza el avance del sprint: el gráfico de avance o burn down.
+  
 # Enlaces de interés de la página Agile Alliance
   > [Scrum Master](https://www.agilealliance.org/glossary/scrum-master/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'scrum*20master))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
  
