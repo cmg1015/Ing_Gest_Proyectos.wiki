@@ -51,6 +51,8 @@ SPRINT
 
 ![image](https://user-images.githubusercontent.com/100435364/159902226-75bb5fea-6917-4655-9b34-d2186ecefdc2.png)
 
+![image](https://user-images.githubusercontent.com/100435364/159902491-96c11fa4-9827-46da-856b-345417aa4b2e.png)
+
 DAILY SCRUM
 
 ![image](https://user-images.githubusercontent.com/100435364/159901247-0faac437-3b4d-4aa8-9738-e9d193b0c191.png)
