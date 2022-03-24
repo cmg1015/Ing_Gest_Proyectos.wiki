@@ -29,6 +29,8 @@
                       importante ser objetivos con el tiempo para una mejor organización.
 
 # Diagrama conceptual
+![image](https://user-images.githubusercontent.com/100435364/159894358-22d04e84-3385-46cb-b49e-ee37ce235e44.png)
+
 # Preguntas de comprensión
 # Enlaces de interés de la página Agile Alliance
   > [Scrum Master](https://www.agilealliance.org/glossary/scrum-master/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'scrum*20master))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
