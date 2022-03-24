@@ -38,6 +38,9 @@
 ***
 > [Scrum Alliance](https://www.agilealliance.org/sponsors/scrum-alliance/)
 
+![image](https://user-images.githubusercontent.com/100435364/159895311-627bbbfb-1959-4f51-a58b-8f775a23e663.png)
+
+
 ***
 
  > [Agile Training](https://www.agilealliance.org/training/)
