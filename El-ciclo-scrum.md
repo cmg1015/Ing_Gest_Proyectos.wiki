@@ -61,6 +61,10 @@ FORMATO DE LA REUNIÓN
 
 ![image](https://user-images.githubusercontent.com/100435364/159895440-a9f93799-eed4-4a1e-8456-84c07620a74f.png)
 
+REVISIÓN DE SPRINT
+
+![image](https://user-images.githubusercontent.com/100435364/159903463-39075a9d-a973-49f3-bdb8-ce01f29fb57c.png)
+
 
 # Preguntas de comprensión
 # Enlaces de interés de la página Agile Alliance
