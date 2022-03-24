@@ -37,6 +37,10 @@ LAS REGLAS DE SCRUM
 
 ![image](https://user-images.githubusercontent.com/100435364/159898403-8f3b59ab-041e-4856-9a9b-4b2551d517da.png)
 
+PRODUCT OWNER
+
+![image](https://user-images.githubusercontent.com/100435364/159899416-c226721b-192b-4cbb-ad26-5c74de9472dc.png)
+
 EL CICLO ITERATIVO EN SCRUM
 
 ![image](https://user-images.githubusercontent.com/100435364/159894358-22d04e84-3385-46cb-b49e-ee37ce235e44.png)
