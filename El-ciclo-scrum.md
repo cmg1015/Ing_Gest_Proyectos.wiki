@@ -45,6 +45,9 @@ EL CICLO ITERATIVO EN SCRUM
 
 ![image](https://user-images.githubusercontent.com/100435364/159894358-22d04e84-3385-46cb-b49e-ee37ce235e44.png)
 
+![image](https://user-images.githubusercontent.com/100435364/159900459-9d3036c2-ee27-4a4d-8a08-fa5542528b88.png)
+
+
 FORMATO DE LA REUNIÓN
 
 ![image](https://user-images.githubusercontent.com/100435364/159895440-a9f93799-eed4-4a1e-8456-84c07620a74f.png)
