@@ -4,7 +4,7 @@ Somos el equipo de trabajo 101 y 102 de la Universidad de Burgos del Grado de In
    * Fatima Ezzahra Makroudi Ouennas ---- FatimaEzzahraM
    * Carmen Marcos Gordillo
    * Malena Pérez Sevilla ---- Mps1013
-   * Alba Sainz González
+   * Alba Sanz González ---- Aalbaa
    * Lucía Segura Benito
 
 Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
