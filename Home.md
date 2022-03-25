@@ -1,6 +1,6 @@
 Somos el equipo de trabajo 101 y 102 de la Universidad de Burgos del Grado de Ingeniería de la Salud
 
-   * Esther Iglesias Gutiérrez 
+   * Esther Iglesias Gutiérrez --- EstherIglesias
    * Fatima Ezzahra Makroudi Ouennas ---- FatimaEzzahraM
    * Carmen Marcos Gordillo
    * Malena Pérez Sevilla ---- Mps1013
