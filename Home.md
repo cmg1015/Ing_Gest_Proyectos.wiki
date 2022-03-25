@@ -1,9 +1,9 @@
 Somos el equipo de trabajo <identificador de grupo de teoría> de la Universidad de Burgos del Grado de Ingeniería de la Salud
 
    * Esther Iglesias Gutiérrez 
-   * Fatima Ezzahra Makroudi Ouennas ----FatimaEzzahraM
+   * Fatima Ezzahra Makroudi Ouennas ---- FatimaEzzahraM
    * Carmen Marcos Gordillo
-   * Malena Pérez Sevilla
+   * Malena Pérez Sevilla ---- Mps1013
    * Alba Sainz González
    * Lucía Segura Benito
 
