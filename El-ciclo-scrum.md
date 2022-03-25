@@ -6,6 +6,7 @@ Dentro del equipo Scrum podemos encontrar al **propietario del producto**: una p
 Dentro de los artefactos más importantes podemos encontrar la **pila del producto**, que registra y prioriza requisitos; la **pila del sprint**, que refleja requisitos desde el punto de vista de los desarrolladores y los **incrementos** o resultados de cada sprint.
 
 Dentro de los eventos encontramos el **sprint**: etapa de trabajo con un objetivo concreto. Para sacar el máximo partido a los sprints se realizan una serie de reuniones. En las reuniones de planificación del sprint  se determina el objetivo del mismo y las tareas para conseguirlo. En el **scrum diario** (una breve reunión diaria) se planea el trabajo a realizar durante el día. En la **revisión del sprint** se analizan los resultados y recogen sugerencias, mientras que en la **retrospectiva del sprint** el equipo analiza su forma de trabajo y planea mejoras para la siguiente iteración.
+
 Con el objetivo de poder planificar la duración de los sprints de forma realista se utiliza una unidad relativa: el **punto de historia**. Cada organización fija su propio punto, el cual es conocido por todos. Deben utilizarse estas medidas teniendo en cuenta la diferencia entre tiempo real y tiempo ideal.
 # Glosario de términos
   * **Sprint:** Consiste en un periodo de tiempo específico durante el cual se construye el incremento del producto, se recomienda no exceder las 4 
