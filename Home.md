@@ -1,4 +1,4 @@
-Somos el equipo de trabajo <identificador de grupo de teoría> de la Universidad de Burgos del Grado de Ingeniería de la Salud
+Somos el equipo de trabajo 101 y 102 de la Universidad de Burgos del Grado de Ingeniería de la Salud
 
    * Esther Iglesias Gutiérrez 
    * Fatima Ezzahra Makroudi Ouennas ---- FatimaEzzahraM
