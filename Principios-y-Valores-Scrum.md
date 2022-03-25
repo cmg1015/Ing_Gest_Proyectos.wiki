@@ -52,7 +52,7 @@ Para dar forma a pilas de productos, historias de usuario, coincidir eventos y r
 Las dos más empleadas son el gráfico burn down y la estimación de póquer.
 * Gráfico burn down:O gráfico de avance. Manera útil para detectar de manera temprana desviaciones que puedan comprometer la entrega final del sprint. Cada desarrollador estima en la pila de sprint el esfuerzo pendiente para cada tarea, reflejando así el esfuerzo pendiente total de todas las tareas aunque no se hayan terminado.
 El avance ideal de un sprint estaría representado por la diagonal que reduce el esfuerzo pendiente de forma continua y gradual. Si la línea se mantiene por encima, se requerirá más tiempo; si ocurre lo contrario, se terminará antes de lo previsto.
-* Estimación de póquer
+* Estimación de póquer: Para conducir las reuniones en las que se estima el esfuerzo y la duración de las tareas. El modelo inicial conta de 8 cartas y cada participante dispone de un juego de cartas y, en la estimación de cada tarea, muestra la combinación que suma el esfuerzo estimado. Evita las habituales discusiones circulares entre diversas opciones de implementación.
 * Estimación sin puntos de historia
 * #Noestimates
 * Estimación en la pared
