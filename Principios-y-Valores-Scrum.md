@@ -35,16 +35,16 @@ Los artefactos y eventos tienen que ser asumidos primero por las personas, ya qu
 _Artefactos_
 
 Facilitan el desarrollo de los principios ágiles.
-* Pila de producto: Entrega de valor (Permite asumir la variabilidad del entorno y centrar los esfuerzos), Desarrollo iterativo e incremental (Hace posible el principio de desarrollo iterativo) y Operativa visible.
-* Pila de Sprint: Desarrollo iterativo e incremental (Marca el pulso del avance) y Operativa visible (Permite conocer el estado del sprint).
-* Incremento: Entrega de valor y Desarrollo iterativo e incremental.
+* Pila de producto
+* Pila de Sprint
+* Incremento
 
 _Eventos_
-* Sprint: Mejora continua, Desarrollo iterativo e incremental, Ritmo de trabajo sostenible, Operativa visible y Cadencia y sincronización global.
-* Reunión de planificación del sprint: Entrega de valor
-* Scrum diario: Operativa visible
-* Revisión del sprint: Entrega de valor y Mejora continua
-* Retrospectiva del sprint: Mejora continua
+* Sprint
+* Reunión de planificación del sprint
+* Scrum diario
+* Revisión del sprint
+* Retrospectiva del sprint
 
 _Prácticas para flexibilizar Scrum_
 
