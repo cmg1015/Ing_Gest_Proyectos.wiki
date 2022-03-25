@@ -2,7 +2,7 @@ Somos el equipo de trabajo 101 y 102 de la Universidad de Burgos del Grado de In
 
    * Esther Iglesias Gutiérrez --- EstherIglesias
    * Fatima Ezzahra Makroudi Ouennas ---- FatimaEzzahraM
-   * Carmen Marcos Gordillo
+   * Carmen Marcos Gordillo ---- Cmg1015
    * Malena Pérez Sevilla ---- Mps1013
    * Alba Sanz González ---- Aalbaa
    * Lucía Segura Benito --- Luciasegura
