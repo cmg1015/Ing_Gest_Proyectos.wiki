@@ -1,46 +1,9 @@
 # Resumen de contenidos
-Lo visto anteriormente no funciona sin unos principio y valores alineados con ella, debido a que las prácticas no son procesos. Scrum se asienta sobre el conocimiento táctico de las personas, así como sobre unos valores organizativos. 
-Necesitamos flexibilidad ya que el objetivo es que la organización sea ágil en su conjunto.
+Hay algo que no se suele mencionar en los cursos de Scrum: el marco que acabamos de aprender, las prácticas y herramientas vistas en la primera parte, no funcionan sin unos** principios y valores** alineados a ellas. Scrum se encuentra sobre el razonamiento táctico de los individuos, así como sobre unos valores organizativos.
+Los modelos de administración facilitan el desarrollo de ciertos inicios de trabajo y valores de la organización, sin los cuales trabajaríamos en vacío. 
+Para hacer una buena administración, se debe estar al día de las últimas herramientas y luego buscar la forma de ajustarlas al equipo. El **objetivo** es que la organización sea ágil en su conjunto.
 
-_Principios_
-
-Son el soporte de las prácticas. Sobre estos principios se basan los artefactos, valores y otras técnicas.
-* Entrega de valor: Entrega temprana y continua del valor al cliente
-* Mejora continua
-* Desarrollo iterativo e incremental: El producto final arranca desde un mínimo viable sobre el que se van añadiendo incrementos.
-* Ritmo de trabajo sostenible: Alcanzar un ritmo que evite la Ley de Parkinson.
-* Atención continua a la excelencia: Empleo de técnicas que garanticen la calidad de productos y servicios, así como detectar errores con antelación.
-* Operativa visible: La info. se comparta con claridad, se identifiquen impedimentos y que todo el equipo conozca el estado del producto y aporte ideas
-* Cadencia y sincronización global: Predecir la frecuencia de reuniones y fechas de entrega (ej: sincronizando sprints de diferentes equipos) 
-* Personas sobre procesos
-
-_Valores_
-
-La cultura de la empresa es la suma de las características organizacionales y de gobernanza, que pueden acelerar o frenar el desarrollo de la agilidad. Los valores son el soporte de la cultura.
-* Asertividad
-* Valoración de talento
-* Claridad
-* Confianza
-* Estructura jerarquizada
-* Propósito común
-* Soporte directivo
-
-_Prácticas para flexibilizar Scrum_
-
-Para dar forma a pilas de productos, historias de usuario, coincidir eventos y reuniones… 
-Las dos más empleadas son el gráfico burn down y la estimación de póquer.
-* Gráfico burn down:O gráfico de avance. Manera útil para detectar de manera temprana desviaciones que puedan comprometer la entrega final del sprint. Cada desarrollador estima en la pila de sprint el esfuerzo pendiente para cada tarea, reflejando así el esfuerzo pendiente total de todas las tareas aunque no se hayan terminado.
-El avance ideal de un sprint estaría representado por la diagonal que reduce el esfuerzo pendiente de forma continua y gradual. Si la línea se mantiene por encima, se requerirá más tiempo; si ocurre lo contrario, se terminará antes de lo previsto.
-* Estimación de póquer: Para conducir las reuniones en las que se estima el esfuerzo y la duración de las tareas. El modelo inicial conta de 8 cartas y cada participante dispone de un juego de cartas y, en la estimación de cada tarea, muestra la combinación que suma el esfuerzo estimado. Evita las habituales discusiones circulares entre diversas opciones de implementación.
-* Estimación sin puntos de historia
-* #Noestimates
-* Estimación en la pared
-* Kanban
-* Trabajo en pareja
-* Técnicas a prueba de errores
-* Gráfico de producto
-* Diagrama de espina
-* Diagrama de árbol
+El fin de los artefactos, eventos  otras técnicas ágiles es conseguir que el trabajo se base en los siguientes _principios_: **entrega de valor** (entrega temprana y continua de valor al cliente), **mejora continua**, **desarrollo iterativo e incremental** (el producto final se arranca a partir de un mínimo viable sobre el que se van agregando incrementos), **ritmo de trabajo sostenible** (Para evitar la Ley de Parkinson),** atención continua a la excelencia** (para garantizar la calidad de los productos y servicios), **operativa visible** (facilitar la participación y detectar inconvenientes de manera temprana) , **cadencia y sincronización global** (predecir la frecuencia de reuniones y fechas de entrega).
 
 
 
