@@ -25,27 +25,6 @@ La cultura de la empresa es la suma de las características organizacionales y d
 * Propósito común
 * Soporte directivo
 
-_Las personas y sus roles_
-
-Los artefactos y eventos tienen que ser asumidos primero por las personas, ya que son personas con talento, comprometidas y conscientes, las prácticas no servirían de nada.
-* Propietario del producto: Su actitud es clave para facilitar una comunicación honesta y fluida
-* Desarrolladores: Para producir un incremento para el cliente con cada iteración, así como de mantener un ritmo sostenible y aplicar una mirada crítica para mejorar sus resultados y métodos
-* Scrum Master: Garantiza que el marco scrum funcione, para ello modera las reúnes diarias y gestiona la resolución de impedimentos con el fin de mantener el avance en el equipo
-
-_Artefactos_
-
-Facilitan el desarrollo de los principios ágiles.
-* Pila de producto
-* Pila de Sprint
-* Incremento
-
-_Eventos_
-* Sprint
-* Reunión de planificación del sprint
-* Scrum diario
-* Revisión del sprint
-* Retrospectiva del sprint
-
 _Prácticas para flexibilizar Scrum_
 
 Para dar forma a pilas de productos, historias de usuario, coincidir eventos y reuniones… 
