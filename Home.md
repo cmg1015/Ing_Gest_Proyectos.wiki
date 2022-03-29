@@ -12,8 +12,9 @@ Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a compr
 
 Nuestras principales fuentes bibliográficas son:
 
-Libro: SCRUM Master
+Libro: [SCRUM MASTER](https://www.scrummanager.net/bok/index.php?title=Scrum_Manager_BoK)
 
-Libro: SCRUM y XP desde las trincheras
+Libro: [SCRUM y XP desde las trincheras](http://www.proyectalis.com/wp-content/uploads/2008/02/scrum-y-xp-desde-las-trincheras.pdf)
 
-Agile Alliance
+[Agile Alliance](https://www.agilealliance.org/)
+
